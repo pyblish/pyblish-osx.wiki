@@ -1,9 +1,11 @@
-Welcome to the pyblish-mavericks wiki!
+![image](https://cloud.githubusercontent.com/assets/2152766/6998101/5c13946c-dbcd-11e4-968b-b357b7c60a06.png)
 
-**Installation**
+### Documentation
 
-1. Install [Qt 5.4.1](http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-mac-x64-clang-5.4.1.dmg)
-1. To `/usr/local/Qt`
-1. Clone [PyQt5](https://github.com/pyqt/python-qt5-mavericks)
-1. Expose PyQt5 to your `PYTHONPATH`
-1. See [Pyblish Suite](https://github.com/pyblish/pyblish-suite/wiki/Installation) to continue
+Pyblish is an open source publishing framework for the visual effects and games pipeline.
+
+### OSX Distribution Coming Soon
+
+Head over to the cross-platform distribution while waiting, or let us know in the chat that you're interested in helping out with a distribution for your platform.
+
+- [Pyblish X](https://github.com/pyblish/pyblish-x/wiki)
