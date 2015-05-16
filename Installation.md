@@ -1,9 +1,14 @@
-> This page is unfinished.
+### Coming Soon
 
-**Installation**
+Pyblish is a cross-platform library, but no installer has yet been made for OSX.
 
-1. Install [Qt 5.4.1](http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-mac-x64-clang-5.4.1.dmg)
-1. To `/usr/local/Qt`
-1. Clone [PyQt5](https://github.com/pyqt/python-qt5-mavericks)
-1. Expose PyQt5 to your `PYTHONPATH`
-1. See [Pyblish Suite](https://github.com/pyblish/pyblish-suite/wiki/Installation) to continue
+You can still get started with Pyblish, head over to the cross-platform distribution to find out more.
+
+You can also join the [forums][] or [chat][] and let us know that you're interested in using and/or helping out with a distribution for your platform.
+
+- [Forums][forums]
+- [Chat][chat]
+- [Cross-platform distribution](https://github.com/pyblish/pyblish-x/wiki)
+
+[chat]: https://gitter.im/pyblish/pyblish
+[forums]: http://forums.pyblish.com
