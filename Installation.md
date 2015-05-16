@@ -1,6 +1,6 @@
 ### Coming Soon
 
-Pyblish is a cross-platform library, but no installer has yet been made for OSX.
+Pyblish is a cross-platform framework, but no installer has yet been made for OSX.
 
 You can still get started with Pyblish, head over to the cross-platform distribution to find out more.
 
