@@ -1,12 +1,50 @@
-### Coming Soon
+Before installing Pyblish, make sure you have the prerequisites.
 
-Pyblish is a cross-platform framework, but no installer has yet been made for OSX.
+- Git
+- Python 2.x
+- PyQt5.4+
 
-You can still get started with Pyblish, head over to the cross-platform distribution to find out more. You can also join the [forums][] or [chat][] and let us know that you're interested in using and/or helping out with a distribution for your platform.
+<br>
+<br>
+
+### Install
+
+Installation is done by cloning the cross-platform distribution of Pyblish and appending it to your path.
+
+```bash
+git clone https://github.com/pyblish/pyblish.git --recursive
+export PYTHONPATH=$PWD/pyblish/pythonpath:$PYTHONPATH
+```
+
+<br>
+
+### Test
+
+Once done, you should have no issues running the following.
+
+```bash
+python -m pyblish_tray
+```
+
+<br>
+
+### Persist
+
+The above command is designed to run at start-up of any machine meant to run Pyblish.
+
+```bash
+echo export PYTHONPATH=$(pwd)/pyblish/pythonpath:\$PYTHONPATH >> ~/.profile
+echo python -m pyblish_tray >> ~/.profile
+```
+
+<br>
+
+### Help
+
+If anything comes to mind, here are some resources for you to consider.
 
 - [Forums][forums]
 - [Chat][chat]
-- [Cross-platform distribution](https://github.com/pyblish/pyblish-x/wiki)
 
 [chat]: https://gitter.im/pyblish/pyblish
 [forums]: http://forums.pyblish.com
