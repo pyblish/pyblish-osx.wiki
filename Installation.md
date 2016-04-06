@@ -12,7 +12,7 @@ Before installing Pyblish, make sure you have the prerequisites.
 Installation is done by cloning the cross-platform distribution of Pyblish and appending it to your path.
 
 ```bash
-git clone https://github.com/pyblish/pyblish.git --recursive
+git clone https://github.com/pyblish/pyblish.git
 export PYTHONPATH=$PWD/pyblish/pythonpath:$PYTHONPATH
 ```
 
