@@ -13,7 +13,7 @@ Installation is done by cloning the cross-platform distribution of Pyblish and a
 
 ```bash
 git clone https://github.com/pyblish/pyblish.git
-export PYTHONPATH=$PWD/pyblish/pythonpath:$PYTHONPATH
+export PYTHONPATH=$(pwd)/pyblish/pythonpath:$PYTHONPATH
 ```
 
 <br>
